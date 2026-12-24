@@ -91,6 +91,6 @@
     "url": "https://github.com/Aquitano/my-pi-setup/issues"
   },
   "overrides": {
-    "axios": "^1.20.0"
+    "axios": "^1.23.0"
   }
 }
